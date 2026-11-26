@@ -71,7 +71,7 @@ if len(skills) < 1:
     errors.append("skills/ is empty, run scripts/sync.py")
 
 for f in [ROOT / ".claude-plugin/marketplace.json", ROOT / "plugin/.claude-plugin/plugin.json", ROOT / "server.json",
-          ROOT / "gemini-extension.json", *sorted((ROOT / "clients").glob("*.json"))]:
+          ROOT / "gemini-extension.json", ROOT / "mcp_config.json", *sorted((ROOT / "clients").glob("*.json"))]:
     try:
         data = json.loads(f.read_text(encoding="utf-8"))
     except Exception as e:
@@ -86,13 +86,40 @@ except Exception as e:
     errors.append(f"clients/codex.toml: {e}")
 
 versions = set()
-for p in ("plugin/.claude-plugin/plugin.json", "gemini-extension.json", "server.json"):
+for p in ("plugin/.claude-plugin/plugin.json", ".antigravity-plugin/plugin.json", "gemini-extension.json", "server.json"):
     try:
         versions.add(json.loads((ROOT / p).read_text(encoding="utf-8"))["version"])
     except Exception:
         pass  # a missing or broken manifest is reported above
 if len(versions) > 1:
-    errors.append(f"plugin.json, gemini-extension.json and server.json have different versions: {sorted(versions)}")
+    errors.append(f"the plugin manifests, gemini-extension.json and server.json have different versions: {sorted(versions)}")
+
+# The Antigravity plugin is the repository root: its manifest, mcp_config.json, skills/ and the logo.
+# The Marketplace lists a plugin only with these manifest fields and a bundled square logo.
+try:
+    ag = json.loads((ROOT / ".antigravity-plugin/plugin.json").read_text(encoding="utf-8"))
+except Exception as e:
+    ag = {}
+    errors.append(f".antigravity-plugin/plugin.json: {e}")
+missing = [k for k in ("name", "displayName", "description", "version", "logo", "suggestedPrompts", "author") if not ag.get(k)]
+if ag and missing:
+    errors.append(f".antigravity-plugin/plugin.json: the Marketplace needs {', '.join(missing)}")
+if ag and not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", str(ag.get("name", ""))):
+    errors.append(".antigravity-plugin/plugin.json: the name must be lowercase kebab-case")
+if len(ag.get("suggestedPrompts") or []) > 3:
+    errors.append(".antigravity-plugin/plugin.json: at most 3 suggestedPrompts")
+logo_path = ag.get("logo") if isinstance(ag.get("logo"), str) else ""
+logo = (ROOT / logo_path).resolve() if logo_path else None
+inside = logo is not None and logo.is_relative_to(ROOT) and logo.is_file()
+logo_data = logo.read_bytes() if inside else b""
+if ag.get("logo") and (logo_data[:8] != b"\x89PNG\r\n\x1a\n" or len(logo_data) < 24):
+    errors.append(f".antigravity-plugin/plugin.json: the logo {ag['logo']} must be a PNG inside the repository")
+elif logo_data:
+    w, h = struct.unpack(">II", logo_data[16:24])
+    if w != h or w < 128:
+        errors.append(f"{ag['logo']}: the Marketplace needs a square logo of 128 px or more, it is {w}x{h}")
+if not (ROOT / ".antigravity-plugin/README.md").is_file():
+    errors.append(".antigravity-plugin/README.md: the Marketplace shows it on the plugin page")
 
 # The plugin folder is what Claude Code installs and what the plugin directory reviews: only what the plugin needs.
 PLUGIN = ROOT / "plugin"

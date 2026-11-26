@@ -3,6 +3,17 @@
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions of each skill and what
 changed in them are in [`skills/CHANGELOG.md`](skills/CHANGELOG.md).
 
+## [1.2.0] - 2026-11-26
+
+### Added
+
+- An Antigravity plugin with the server and the skills, installed with
+  `agy plugin install https://github.com/surveyninjaio/surveyninja-mcp`. The plugin is the repository root:
+  `.antigravity-plugin/plugin.json`, its README, `mcp_config.json`, `skills/` and the logo
+  `assets/antigravity-icon.png`.
+- `scripts/check.py` checks the Antigravity manifest: the fields the Marketplace needs, the logo, the README, the
+  server address and the version.
+
 ## [1.1.0] - 2026-10-30
 
 ### Changed

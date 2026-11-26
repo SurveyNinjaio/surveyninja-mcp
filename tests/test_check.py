@@ -129,5 +129,33 @@ class CheckTest(unittest.TestCase):
         shutil.copyfile(self.repo / "assets/logo.png", self.repo / "plugin/.claude-plugin/icon.png")
         self.assert_fails_with("needs a square PNG of 512 to 2048 px under 2 MB, it is 500x500")
 
+    def test_the_antigravity_manifest_needs_the_marketplace_fields(self):
+        path = self.repo / ".antigravity-plugin/plugin.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        del data["logo"], data["suggestedPrompts"]
+        path.write_text(json.dumps(data), encoding="utf-8")
+        self.assert_fails_with(".antigravity-plugin/plugin.json: the Marketplace needs logo, suggestedPrompts")
+
+    def test_the_antigravity_version_must_match(self):
+        self.edit(self.repo / ".antigravity-plugin/plugin.json", '"version": "', '"version": "0.0.1-')
+        self.assert_fails_with("have different versions")
+
+    def test_the_antigravity_mcp_config_needs_the_server_url(self):
+        self.edit(self.repo / "mcp_config.json", "https://mcp.surveyninja.io/mcp/v1", "https://example.com/mcp")
+        self.assert_fails_with("mcp_config.json: no https://mcp.surveyninja.io/mcp/v1")
+
+    def test_a_missing_antigravity_logo_fails(self):
+        self.edit(self.repo / ".antigravity-plugin/plugin.json", "assets/antigravity-icon.png", "assets/none.png")
+        self.assert_fails_with("the logo assets/none.png must be a PNG inside the repository")
+
+    def test_an_antigravity_logo_outside_the_repository_fails(self):
+        shutil.copyfile(self.repo / "assets/antigravity-icon.png", self.tmp / "outside.png")
+        self.edit(self.repo / ".antigravity-plugin/plugin.json", "assets/antigravity-icon.png", "../outside.png")
+        self.assert_fails_with("the logo ../outside.png must be a PNG inside the repository")
+
+    def test_a_missing_antigravity_readme_fails(self):
+        (self.repo / ".antigravity-plugin/README.md").unlink()
+        self.assert_fails_with(".antigravity-plugin/README.md: the Marketplace shows it")
+
 if __name__ == "__main__":
     unittest.main()

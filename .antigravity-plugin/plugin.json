@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "surveyninja",
+  "displayName": "SurveyNinja",
+  "version": "1.2.0",
+  "description": "Build surveys from a brief, read responses and make reports in SurveyNinja from your agent: the MCP server and 25 ready-made skills.",
+  "logo": "assets/antigravity-icon.png",
+  "suggestedPrompts": [
+    "Build a customer satisfaction survey in SurveyNinja from this brief",
+    "Check my SurveyNinja survey before I launch it",
+    "Summarize the open answers in my latest SurveyNinja survey"
+  ],
+  "author": {
+    "name": "SurveyNinja",
+    "email": "team@surveyninja.io",
+    "url": "https://surveyninja.io"
+  },
+  "homepage": "https://surveyninja.io/features/mcp-server",
+  "repository": "https://github.com/surveyninjaio/surveyninja-mcp",
+  "license": "MIT",
+  "keywords": ["surveyninja", "surveys", "forms", "quiz", "polls", "feedback", "nps", "mcp"]
+}

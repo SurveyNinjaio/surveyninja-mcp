@@ -84,6 +84,19 @@ gemini extensions install https://github.com/surveyninjaio/surveyninja-mcp
 Only the server: add [`clients/gemini.json`](../clients/gemini.json) to `~/.gemini/settings.json`. If Gemini CLI
 does not offer to sign in by itself, run `/mcp auth surveyninja`.
 
+### Antigravity
+
+With the skills, as a plugin:
+
+```bash
+agy plugin install https://github.com/surveyninjaio/surveyninja-mcp
+```
+
+Open **Customizations** in the Antigravity App, find the SurveyNinja server and click **Authenticate**; in the CLI,
+open `/plugin`, expand surveyninja under **Installed** and choose **Sign in**. SurveyNinja opens in the browser:
+choose the workspace, click **Allow access**, and if the browser shows an authorization code, copy and paste it into
+Antigravity.
+
 ### Codex
 
 Add [`clients/codex.toml`](../clients/codex.toml) to `~/.codex/config.toml`, then sign in:

@@ -1,7 +1,7 @@
 {
   "name": "surveyninja",
   "displayName": "SurveyNinja",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Build surveys, read responses and make reports in SurveyNinja from Claude: the MCP server and ready-made skills.",
   "author": {
     "name": "SurveyNinja",

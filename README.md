@@ -19,8 +19,8 @@ The [SurveyNinja](https://surveyninja.io/?utm_source=github&utm_medium=readme&ut
 ready-made skills for your AI assistant. Describe a survey in plain words and the assistant builds it in your
 account, checks it before launch, reads the responses and prepares a report you can send.
 
-Works in Claude, ChatGPT, Claude Code, Cursor, VS Code, Codex, Gemini CLI and other assistants that connect to
-remote MCP servers. Every SurveyNinja plan includes it, Free too.
+Works in Claude, ChatGPT, Claude Code, Cursor, VS Code, Codex, Gemini CLI, Antigravity and other assistants that
+connect to remote MCP servers. Every SurveyNinja plan includes it, Free too.
 
 ```text
 You:  Build a survey for our repair shop customers: rate the work and collect
@@ -134,6 +134,26 @@ Or only the server, in `~/.gemini/settings.json`:
 ```
 
 If Gemini CLI does not offer to sign in by itself, run `/mcp auth surveyninja`.
+
+</details>
+
+<details>
+<summary><b>Antigravity</b></summary>
+
+<br>
+
+As a plugin, with the server and the skills at once:
+
+```bash
+agy plugin install https://github.com/surveyninjaio/surveyninja-mcp
+```
+
+Open **Customizations** in the Antigravity App, find the SurveyNinja server and click **Authenticate**; in the CLI,
+open `/plugin`, expand surveyninja under **Installed** and choose **Sign in**. SurveyNinja opens in the browser:
+choose the workspace, click **Allow access**, and if the browser shows an authorization code, copy and paste it into
+Antigravity. The plugin is the repository root: its manifest is
+[`.antigravity-plugin/plugin.json`](.antigravity-plugin/plugin.json), the server is in
+[`mcp_config.json`](mcp_config.json).
 
 </details>
 
