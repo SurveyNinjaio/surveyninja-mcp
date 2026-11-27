@@ -7,12 +7,19 @@
 <p align="center">
 <!-- generated:badges -->
   <a href="skills/"><img alt="Skills: 25" src="https://img.shields.io/badge/skills-25-8b5cf6?style=flat-square"></a>
-  <a href="docs/tools.md"><img alt="Tools: 173+" src="https://img.shields.io/badge/tools-173%2B-8b5cf6?style=flat-square"></a>
+  <a href="docs/tools.md"><img alt="Tools: 183+" src="https://img.shields.io/badge/tools-183%2B-8b5cf6?style=flat-square"></a>
 <!-- /generated:badges -->
   <img alt="MCP: Streamable HTTP" src="https://img.shields.io/badge/MCP-Streamable%20HTTP-24292f?style=flat-square">
   <img alt="Free plan included" src="https://img.shields.io/badge/plans-Free%20included-24292f?style=flat-square">
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-24292f?style=flat-square"></a>
   <a href="https://m8ven.ai/mcp/surveyninjaio-surveyninja-mcp-a7lzx4?s=readme"><img alt="M8ven verified" src="https://m8ven.ai/badge/mcp/surveyninjaio-surveyninja-mcp-a7lzx4?v=e5d24f4c4d26594034103f0869a392ba&variant=verified"></a>
+</p>
+
+<p align="center">
+  <a href="https://claude.ai/directory/4f8a469c-bcb2-4ec2-a117-9f7e52abfc1e"><img alt="In the Claude connectors directory" src="https://img.shields.io/badge/Claude-connectors%20directory-D97757?style=flat-square&logo=claude&logoColor=white"></a>
+  <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae9f60b56ec81919ebd6a5b6c30b8aa"><img alt="In the ChatGPT plugin directory" src="https://img.shields.io/badge/ChatGPT-plugin%20directory-10A37F?style=flat-square"></a>
+  <a href="https://cursor.directory/plugins/surveyninja"><img alt="In Cursor Directory" src="https://img.shields.io/badge/cursor.directory-SurveyNinja-000000?style=flat-square"></a>
+  <a href="https://registry.modelcontextprotocol.io/v0/servers?search=io.surveyninja/mcp"><img alt="In the official MCP Registry as io.surveyninja/mcp" src="https://img.shields.io/badge/MCP%20Registry-io.surveyninja%2Fmcp-24292f?style=flat-square&logo=modelcontextprotocol&logoColor=white"></a>
 </p>
 
 The [SurveyNinja](https://surveyninja.io/?utm_source=github&utm_medium=readme&utm_campaign=mcp) MCP server and
@@ -32,7 +39,8 @@ AI:   ✓ picked question types  ✓ built 7 questions and 2 branches  ✓ appli
 ## Quick start
 
 1. **Have a SurveyNinja account.** [Sign up for free](https://app.surveyninja.io/#signup) if you don't have one.
-2. **Add the server** `https://mcp.surveyninja.io/mcp/v1` to your assistant. Steps for each assistant are below.
+2. **Add the server** `https://mcp.surveyninja.io/mcp/v1` to your assistant, or install SurveyNinja from its
+   directory. Steps for each assistant are below.
 3. **Allow access.** Sign in to SurveyNinja when the assistant asks, choose a workspace and click **Allow access**.
    Most assistants need no key; for the rest, use an API key as shown below.
 4. **Ask:** “Show my surveys and how many responses came in this week.”
@@ -53,14 +61,23 @@ server and a copy of the skills, nothing else. Only the server, without the skil
 claude mcp add --transport http surveyninja https://mcp.surveyninja.io/mcp/v1
 ```
 
-### Claude and ChatGPT
+### Claude, ChatGPT and Cursor: from their directories
 
-**Claude** on the web or in the desktop app: **Settings → Connectors → Add custom connector**. Enter a name, for
-example SurveyNinja, and the server address, click **Add**, then **Connect**, and allow access in SurveyNinja. On
-Claude Team and Enterprise an organization owner adds the connector first, then each member connects it.
+**Claude** on the web or in the desktop app: open
+[SurveyNinja in the connectors directory](https://claude.ai/directory/4f8a469c-bcb2-4ec2-a117-9f7e52abfc1e),
+click **Connect to Claude**, choose a workspace in SurveyNinja and click **Allow access**. On Claude Team and
+Enterprise an organization owner adds the connector first, then each member connects it. Or add the server address
+by hand under **Settings → Connectors → Add custom connector**.
 
-**ChatGPT:** turn on developer mode in the ChatGPT settings (it is available on some ChatGPT plans), create a
-connector with the server address and OAuth authentication, then allow access in SurveyNinja.
+**ChatGPT:** open
+[SurveyNinja in the plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ae9f60b56ec81919ebd6a5b6c30b8aa)
+and click **Install plugin**. The plugin brings the server and the skills; sign in with SurveyNinja, choose a
+workspace and click **Allow access**. Or connect by hand: turn on developer mode in the ChatGPT settings (it is
+available on some ChatGPT plans) and create a connector with the server address and OAuth authentication.
+
+**Cursor:** open [SurveyNinja in Cursor Directory](https://cursor.directory/plugins/surveyninja) and click
+**Add to Cursor** on the MCP Servers tab, then sign in to the `surveyninja` server. The directory also lists the
+skills. To add the server by hand, see Cursor below.
 
 ### Other assistants
 
@@ -199,7 +216,7 @@ The same configs as files are in [`clients/`](clients/), and every step with tro
 |---|---|
 | **Server** | `https://mcp.surveyninja.io/mcp/v1`, Streamable HTTP, nothing to deploy on your side |
 | **Sign-in** | **Allow access** (OAuth): one workspace you choose, the assistant renews access by itself. Or an **API key** from **Settings → API / MCP**: every workspace where you are the owner or a member |
-| **Tools** | 173+: 63 only read, 72 delete or overwrite data and are marked. [Full list](docs/tools.md) |
+| **Tools** | 183+: 66 only read, 79 delete or overwrite data and are marked. [Full list](docs/tools.md) |
 | **Permissions** | Yours: the assistant can do what your role and your plan allow, nothing more |
 | **Plans** | Every plan, Free included |
 | **Limits** | 180 requests per minute per user; links to exported files work for one hour |

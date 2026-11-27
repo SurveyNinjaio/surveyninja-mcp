@@ -17,7 +17,9 @@
     "get_quiz_versions",
     "restore_quiz_version",
     "update_quiz_note",
-    "update_quiz_settings"
+    "update_quiz_settings",
+    "convert_quiz_type",
+    "set_template_hidden"
   ],
   "Questions and logic": [
     "get_quiz_structure",
@@ -60,7 +62,9 @@
     "export_quiz_print",
     "manage_quiz_unique_links",
     "get_share_links",
-    "set_share_link_active"
+    "set_share_link_active",
+    "manage_quiz_site_placement",
+    "manage_workspace_sites"
   ],
   "Promo codes": [
     "create_promocode_group",
@@ -91,7 +95,10 @@
     "set_answer_note",
     "toggle_answer_visibility",
     "set_answers_order_mode",
-    "delete_quiz_answers"
+    "delete_quiz_answers",
+    "get_answer_protocol",
+    "get_media_answer_link",
+    "dismiss_answer_quality_flag"
   ],
   "Reports": [
     "get_quiz_summary",
@@ -176,7 +183,8 @@
     "save_workspace_role",
     "delete_workspace_role",
     "set_workspace_member_blocked",
-    "set_workspace_member_api_access"
+    "set_workspace_member_api_access",
+    "set_workspace_seats"
   ],
   "Account and workspace": [
     "get_user_me",
@@ -201,7 +209,9 @@
     "get_tariff_list",
     "get_partner_program",
     "manage_partner_source",
-    "get_respondent_campaigns"
+    "get_respondent_campaigns",
+    "get_quiz_tariff_pause",
+    "resolve_quiz_tariff_pause"
   ],
   "Email campaigns": [
     "get_mailing_state"

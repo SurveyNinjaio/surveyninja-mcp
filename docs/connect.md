@@ -33,17 +33,28 @@ The key acts on your behalf with your permissions. Delete it on the same page to
 
 ### Claude
 
-1. In Claude on the web or in the desktop app, open **Settings → Connectors** and click **Add custom connector**.
-2. Enter a name, for example SurveyNinja, and the server address.
-3. Click **Add**, then **Connect**, and allow access in SurveyNinja.
+SurveyNinja is in the Claude connectors directory:
+
+1. Open [SurveyNinja in the directory](https://claude.ai/directory/4f8a469c-bcb2-4ec2-a117-9f7e52abfc1e) and click
+   **Connect to Claude**.
+2. Choose a workspace in SurveyNinja and click **Allow access**.
 
 On Claude Team and Enterprise an organization owner adds the connector first, then each member connects it.
 
+Or add it by hand: in Claude on the web or in the desktop app, open **Settings → Connectors**, click **Add custom
+connector**, enter a name, for example SurveyNinja, and the server address, then click **Add** and **Connect**.
+
 ### ChatGPT
 
-1. Turn on developer mode in the ChatGPT settings. It is available on some ChatGPT plans.
-2. Create a connector with the server address and OAuth authentication.
-3. Allow access in SurveyNinja.
+SurveyNinja is in the ChatGPT plugin directory. The plugin adds the server and the skills:
+
+1. Open
+   [SurveyNinja in the plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ae9f60b56ec81919ebd6a5b6c30b8aa)
+   and click **Install plugin**.
+2. Sign in with SurveyNinja, choose a workspace and click **Allow access**.
+
+Or connect by hand: turn on developer mode in the ChatGPT settings (it is available on some ChatGPT plans), create a
+connector with the server address and OAuth authentication, then allow access in SurveyNinja.
 
 ### Claude Code
 
@@ -64,7 +75,10 @@ Then type `/mcp` in Claude Code, select the SurveyNinja server and sign in.
 
 ### Cursor
 
-Add [`clients/cursor.json`](../clients/cursor.json) to `~/.cursor/mcp.json` for all projects, or to
+From the directory: open [SurveyNinja in Cursor Directory](https://cursor.directory/plugins/surveyninja) and click
+**Add to Cursor** on the MCP Servers tab, then sign in to the `surveyninja` server.
+
+Or by hand: add [`clients/cursor.json`](../clients/cursor.json) to `~/.cursor/mcp.json` for all projects, or to
 `.cursor/mcp.json` for one project. Open the MCP section in the Cursor settings and sign in to the `surveyninja`
 server.
 

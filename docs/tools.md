@@ -2,7 +2,7 @@
 
 # SurveyNinja MCP tools
 
-173 tools by section. 63 only read. 72 delete or overwrite data and carry the
+183 tools by section. 66 only read. 79 delete or overwrite data and carry the
 `destructiveHint` annotation, so your client can ask before it calls them. The rest create or change data, and
 some act at once: publishing a survey or inviting a member, for example.
 
@@ -14,7 +14,7 @@ recipient). Those are set up in the app.
 Your client gets the server's own list with `tools/list` when it connects. Tool names say `quiz` where the app
 says survey: they mean the same thing.
 
-[Surveys](#surveys) <sub>18</sub> &nbsp;|&nbsp; [Questions and logic](#questions-and-logic) <sub>10</sub> &nbsp;|&nbsp; [Variables and hidden fields](#variables-and-hidden-fields) <sub>12</sub> &nbsp;|&nbsp; [Themes](#themes) <sub>6</sub> &nbsp;|&nbsp; [Sharing](#sharing) <sub>7</sub> &nbsp;|&nbsp; [Promo codes](#promo-codes) <sub>6</sub> &nbsp;|&nbsp; [Online booking](#online-booking) <sub>8</sub> &nbsp;|&nbsp; [Answers](#answers) <sub>11</sub> &nbsp;|&nbsp; [Reports](#reports) <sub>21</sub> &nbsp;|&nbsp; [Exports](#exports) <sub>7</sub> &nbsp;|&nbsp; [Notifications and email](#notifications-and-email) <sub>14</sub> &nbsp;|&nbsp; [Integrations and webhooks](#integrations-and-webhooks) <sub>15</sub> &nbsp;|&nbsp; [Folders](#folders) <sub>4</sub> &nbsp;|&nbsp; [Team and roles](#team-and-roles) <sub>12</sub> &nbsp;|&nbsp; [Account and workspace](#account-and-workspace) <sub>16</sub> &nbsp;|&nbsp; [Plan and partners](#plan-and-partners) <sub>5</sub> &nbsp;|&nbsp; [Email campaigns](#email-campaigns) <sub>1</sub>
+[Surveys](#surveys) <sub>20</sub> &nbsp;|&nbsp; [Questions and logic](#questions-and-logic) <sub>10</sub> &nbsp;|&nbsp; [Variables and hidden fields](#variables-and-hidden-fields) <sub>12</sub> &nbsp;|&nbsp; [Themes](#themes) <sub>6</sub> &nbsp;|&nbsp; [Sharing](#sharing) <sub>9</sub> &nbsp;|&nbsp; [Promo codes](#promo-codes) <sub>6</sub> &nbsp;|&nbsp; [Online booking](#online-booking) <sub>8</sub> &nbsp;|&nbsp; [Answers](#answers) <sub>14</sub> &nbsp;|&nbsp; [Reports](#reports) <sub>21</sub> &nbsp;|&nbsp; [Exports](#exports) <sub>7</sub> &nbsp;|&nbsp; [Notifications and email](#notifications-and-email) <sub>14</sub> &nbsp;|&nbsp; [Integrations and webhooks](#integrations-and-webhooks) <sub>15</sub> &nbsp;|&nbsp; [Folders](#folders) <sub>4</sub> &nbsp;|&nbsp; [Team and roles](#team-and-roles) <sub>13</sub> &nbsp;|&nbsp; [Account and workspace](#account-and-workspace) <sub>16</sub> &nbsp;|&nbsp; [Plan and partners](#plan-and-partners) <sub>7</sub> &nbsp;|&nbsp; [Email campaigns](#email-campaigns) <sub>1</sub>
 
 ## Surveys
 
@@ -38,6 +38,8 @@ says survey: they mean the same thing.
 | `restore_quiz_version` | Restore previous quiz version | destructive |
 | `update_quiz_note` | Quiz note | destructive |
 | `update_quiz_settings` | Quiz settings | destructive |
+| `convert_quiz_type` | Make a website survey a regular quiz | destructive |
+| `set_template_hidden` | Hide account template | destructive |
 
 ## Questions and logic
 
@@ -93,6 +95,8 @@ says survey: they mean the same thing.
 | `manage_quiz_unique_links` | Unique quiz links | destructive |
 | `get_share_links` | List public links | read |
 | `set_share_link_active` | Disable or enable a public link | destructive |
+| `manage_quiz_site_placement` | Survey on a website: display scenario | destructive |
+| `manage_workspace_sites` | Workspace websites | destructive |
 
 ## Promo codes
 
@@ -133,6 +137,9 @@ says survey: they mean the same thing.
 | `toggle_answer_visibility` | Hide an answer from reports | write |
 | `set_answers_order_mode` | Question order in an answer | destructive |
 | `delete_quiz_answers` | Delete answers | destructive |
+| `get_answer_protocol` | Answer protocol | read |
+| `get_media_answer_link` | Link to an audio or video response recording | read |
+| `dismiss_answer_quality_flag` | Dismiss the suspicious answer mark | destructive |
 
 ## Reports
 
@@ -236,6 +243,7 @@ says survey: they mean the same thing.
 | `delete_workspace_role` | Delete member role | destructive |
 | `set_workspace_member_blocked` | Close or restore member access | destructive |
 | `set_workspace_member_api_access` | Member API access | destructive |
+| `set_workspace_seats` | Choose who keeps a seat | destructive |
 
 ## Account and workspace
 
@@ -267,6 +275,8 @@ says survey: they mean the same thing.
 | `get_partner_program` | Partner program | read, *API key only* |
 | `manage_partner_source` | Partner source labels | destructive, *API key only* |
 | `get_respondent_campaigns` | Ordered respondents | read |
+| `get_quiz_tariff_pause` | What paused after a plan change | read |
+| `resolve_quiz_tariff_pause` | Send missed responses after upgrade | destructive |
 
 ## Email campaigns
 

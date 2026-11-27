@@ -3,6 +3,20 @@
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions of each skill and what
 changed in them are in [`skills/CHANGELOG.md`](skills/CHANGELOG.md).
 
+## [Unreleased]
+
+### Changed
+
+- Claude, ChatGPT and Cursor connect from their directories: the README and `docs/connect.md` link to the SurveyNinja
+  cards in the Claude connectors directory, the ChatGPT plugin directory and Cursor Directory. ChatGPT installs from
+  the plugin directory; developer mode stays as the manual option.
+- The README shows where SurveyNinja is listed: the Claude connectors directory, the ChatGPT plugin directory, Cursor
+  Directory and the official MCP Registry.
+- The tool reference lists 183 tools, 7 of them only with an API key. New since 1.2.0: converting a website survey
+  into a regular quiz, hiding an account template, a survey's display scenario on a website and the workspace's
+  websites, the answer protocol, a link to an audio or video response, dismissing the suspicious answer mark,
+  choosing who keeps a seat, and what paused after a plan change with sending the missed responses.
+
 ## [1.2.0] - 2026-11-26
 
 ### Added
