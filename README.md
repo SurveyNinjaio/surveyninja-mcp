@@ -20,6 +20,7 @@
   <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae9f60b56ec81919ebd6a5b6c30b8aa"><img alt="In the ChatGPT plugin directory" src="https://img.shields.io/badge/ChatGPT-plugin%20directory-10A37F?style=flat-square"></a>
   <a href="https://cursor.directory/plugins/surveyninja"><img alt="In Cursor Directory" src="https://img.shields.io/badge/cursor.directory-SurveyNinja-000000?style=flat-square"></a>
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=io.surveyninja/mcp"><img alt="In the official MCP Registry as io.surveyninja/mcp" src="https://img.shields.io/badge/MCP%20Registry-io.surveyninja%2Fmcp-24292f?style=flat-square&logo=modelcontextprotocol&logoColor=white"></a>
+  <a href="https://glama.ai/mcp/connectors/io.surveyninja/mcp"><img alt="SurveyNinja MCP connector on Glama" src="https://img.shields.io/badge/Glama-MCP%20connector-24292f?style=flat-square"></a>
 </p>
 
 The [SurveyNinja](https://surveyninja.io/?utm_source=github&utm_medium=readme&utm_campaign=mcp) MCP server and
