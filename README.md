@@ -18,7 +18,7 @@
 <p align="center">
   <a href="https://claude.ai/directory/4f8a469c-bcb2-4ec2-a117-9f7e52abfc1e"><img alt="In the Claude connectors directory" src="https://img.shields.io/badge/Claude-connectors%20directory-D97757?style=flat-square&logo=claude&logoColor=white"></a>
   <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae9f60b56ec81919ebd6a5b6c30b8aa"><img alt="In the ChatGPT plugin directory" src="https://img.shields.io/badge/ChatGPT-plugin%20directory-10A37F?style=flat-square"></a>
-  <a href="https://cursor.directory/plugins/surveyninja"><img alt="In Cursor Directory" src="https://img.shields.io/badge/cursor.directory-SurveyNinja-000000?style=flat-square"></a>
+  <a href="https://grok-build.directory/plugins/surveyninja"><img alt="In Grok Build Directory (formerly Cursor Directory)" src="https://img.shields.io/badge/Grok%20Build-directory-000000?style=flat-square"></a>
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=io.surveyninja/mcp"><img alt="In the official MCP Registry as io.surveyninja/mcp" src="https://img.shields.io/badge/MCP%20Registry-io.surveyninja%2Fmcp-24292f?style=flat-square&logo=modelcontextprotocol&logoColor=white"></a>
   <a href="https://glama.ai/mcp/connectors/io.surveyninja/mcp"><img alt="SurveyNinja MCP connector on Glama" src="https://img.shields.io/badge/Glama-MCP%20connector-24292f?style=flat-square"></a>
 </p>
@@ -73,10 +73,10 @@ by hand under **Settings → Connectors → Add custom connector**.
 **ChatGPT:** open
 [SurveyNinja in the plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ae9f60b56ec81919ebd6a5b6c30b8aa)
 and click **Install plugin**. The plugin brings the server and the skills; sign in with SurveyNinja, choose a
-workspace and click **Allow access**. Or connect by hand: turn on developer mode in the ChatGPT settings (it is
-available on some ChatGPT plans) and create a connector with the server address and OAuth authentication.
+workspace and click **Allow access**. Or connect by hand: turn on developer mode in the ChatGPT settings and create a
+connector with the server address and OAuth authentication.
 
-**Cursor:** open [SurveyNinja in Cursor Directory](https://cursor.directory/plugins/surveyninja) and click
+**Cursor:** open [SurveyNinja in Grok Build Directory (formerly Cursor Directory)](https://grok-build.directory/plugins/surveyninja) and click
 **Add to Cursor** on the MCP Servers tab, then sign in to the `surveyninja` server. The directory also lists the
 skills. To add the server by hand, see Cursor below.
 
@@ -334,7 +334,9 @@ stores that data on a server in the EU behind Cloudflare and handles it under th
 - [MCP server page](https://surveyninja.io/features/mcp-server?utm_source=github&utm_medium=readme&utm_campaign=mcp)
 - [Skills catalog](https://surveyninja.io/skills?utm_source=github&utm_medium=readme&utm_campaign=mcp)
 - [MCP and API documentation](https://surveyninja.io/dev/api/mcp?utm_source=github&utm_medium=readme&utm_campaign=mcp)
+- [Engineering write-up: Building a 190-Tool Remote MCP Server in Production](https://surveyninja.io/blog/building-large-remote-mcp-server?utm_source=github&utm_medium=readme&utm_campaign=mcp)
 - [LinkedIn](https://www.linkedin.com/company/surveyninjaio)
+- [X (@surveyninjaio)](https://x.com/surveyninjaio)
 
 ## License
 

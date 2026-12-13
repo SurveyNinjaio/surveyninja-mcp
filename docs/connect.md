@@ -53,7 +53,7 @@ SurveyNinja is in the ChatGPT plugin directory. The plugin adds the server and t
    and click **Install plugin**.
 2. Sign in with SurveyNinja, choose a workspace and click **Allow access**.
 
-Or connect by hand: turn on developer mode in the ChatGPT settings (it is available on some ChatGPT plans), create a
+Or connect by hand: turn on developer mode in the ChatGPT settings, create a
 connector with the server address and OAuth authentication, then allow access in SurveyNinja.
 
 ### Claude Code
@@ -75,7 +75,7 @@ Then type `/mcp` in Claude Code, select the SurveyNinja server and sign in.
 
 ### Cursor
 
-From the directory: open [SurveyNinja in Cursor Directory](https://cursor.directory/plugins/surveyninja) and click
+From the directory: open [SurveyNinja in Grok Build Directory (formerly Cursor Directory)](https://grok-build.directory/plugins/surveyninja) and click
 **Add to Cursor** on the MCP Servers tab, then sign in to the `surveyninja` server.
 
 Or by hand: add [`clients/cursor.json`](../clients/cursor.json) to `~/.cursor/mcp.json` for all projects, or to
