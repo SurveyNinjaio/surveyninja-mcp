@@ -334,7 +334,8 @@ stores that data on a server in the EU behind Cloudflare and handles it under th
 - [MCP server page](https://surveyninja.io/features/mcp-server?utm_source=github&utm_medium=readme&utm_campaign=mcp)
 - [Skills catalog](https://surveyninja.io/skills?utm_source=github&utm_medium=readme&utm_campaign=mcp)
 - [MCP and API documentation](https://surveyninja.io/dev/api/mcp?utm_source=github&utm_medium=readme&utm_campaign=mcp)
-- [Engineering write-up: Building a 190-Tool Remote MCP Server in Production](https://surveyninja.io/blog/building-large-remote-mcp-server?utm_source=github&utm_medium=readme&utm_campaign=mcp)
+- [Engineering write-up: Building a 190+ Tool Remote MCP Server in Production](https://surveyninja.io/blog/building-large-remote-mcp-server?utm_source=github&utm_medium=readme&utm_campaign=mcp)
+- [Engineering write-up: One MCP Repo, Five AI Clients, and 25 SKILL.md Playbooks in Production](https://surveyninja.io/blog/packaging-mcp-skills-five-ai-clients?utm_source=github&utm_medium=readme&utm_campaign=mcp)
 - [LinkedIn](https://www.linkedin.com/company/surveyninjaio)
 - [X (@surveyninjaio)](https://x.com/surveyninjaio)
 
