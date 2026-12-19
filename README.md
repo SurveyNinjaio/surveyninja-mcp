@@ -3,6 +3,8 @@
 <p align="center">
   <a href="#quick-start"><b>Quick start</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="#skills"><b>Skills</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="docs/tools.md"><b>Tools</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="docs/prompts.md"><b>What to ask</b></a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="docs/connect.md"><b>Connecting</b></a>
 </p>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-surveyninjaio-surveyninja-mcp-4535c862/badge.svg)](https://www.tensorblock.co/mcp/servers/github-surveyninjaio-surveyninja-mcp-4535c862)
+
 
 <p align="center">
 <!-- generated:badges -->
